@@ -1,0 +1,15 @@
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\bin\Debug\Arrays1DConsole.exe.config
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\bin\Debug\Arrays1DConsole.exe
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\bin\Debug\Arrays1DConsole.pdb
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.csproj.SuggestedBindingRedirects.cache
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.csproj.CoreCompileInputs.cache
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.exe
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.pdb
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.csproj.AssemblyReference.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DConsole\bin\Debug\Arrays1DConsole.exe.config
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DConsole\bin\Debug\Arrays1DConsole.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DConsole\bin\Debug\Arrays1DConsole.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.csproj.AssemblyReference.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DConsole\obj\Debug\Arrays1DConsole.pdb

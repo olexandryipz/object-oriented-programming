@@ -1,0 +1,49 @@
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.exe
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.deps.json
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.runtimeconfig.json
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.dll
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.pdb
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.Form1.resources
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.csproj.GenerateResource.cache
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.AssemblyInfoInputs.cache
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.AssemblyInfo.cs
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.csproj.CoreCompileInputs.cache
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.dll
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\refint\TravelForm.dll
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.pdb
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.genruntimeconfig.cache
+C:\Users\357\Desktop\OPP-Lab6\TravelForm\obj\Debug\net7.0-windows\ref\TravelForm.dll
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.exe
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.deps.json
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.runtimeconfig.json
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.dll
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.pdb
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.Form1.resources
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.csproj.GenerateResource.cache
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.AssemblyInfoInputs.cache
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.AssemblyInfo.cs
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.csproj.CoreCompileInputs.cache
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.dll
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\refint\TravelForm.dll
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.pdb
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.genruntimeconfig.cache
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\ref\TravelForm.dll
+C:\Users\357\Desktop\OOP-Lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.sourcelink.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.runtimeconfig.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\bin\Debug\net7.0-windows\TravelForm.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.Form1.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.csproj.GenerateResource.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\refint\TravelForm.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\TravelForm.genruntimeconfig.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab6\TravelForm\obj\Debug\net7.0-windows\ref\TravelForm.dll

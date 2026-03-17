@@ -1,0 +1,26 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "ea2ea3d4-ca1d-4abe-ac4f-94414ee15a80": {
+      "ProjectGuid": "ea2ea3d4-ca1d-4abe-ac4f-94414ee15a80",
+      "DisplayName": "Arrays1DWinForms",
+      "ColorIndex": 0
+    },
+    "81de8679-b910-4de0-b1a1-2532b718be74": {
+      "ProjectGuid": "81de8679-b910-4de0-b1a1-2532b718be74",
+      "DisplayName": "Arrays1DConsole",
+      "ColorIndex": 1
+    },
+    "b6053c72-fe45-40f7-ad53-f55bd11a96ef": {
+      "ProjectGuid": "b6053c72-fe45-40f7-ad53-f55bd11a96ef",
+      "DisplayName": "Arrays1DConsole",
+      "ColorIndex": 2
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Прочие файлы",
+      "ColorIndex": -1
+    }
+  },
+  "NextColorIndex": 3
+}

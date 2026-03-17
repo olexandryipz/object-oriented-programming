@@ -1,0 +1,21 @@
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\bin\Debug\Arrays1DWinForms.exe.config
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\bin\Debug\Arrays1DWinForms.exe
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\bin\Debug\Arrays1DWinForms.pdb
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.csproj.AssemblyReference.cache
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.csproj.SuggestedBindingRedirects.cache
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.Form1.resources
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.Properties.Resources.resources
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.csproj.GenerateResource.cache
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.csproj.CoreCompileInputs.cache
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.exe
+C:\Users\ipz231_soyu\source\repos\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.csproj.AssemblyReference.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.Form1.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.Properties.Resources.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.csproj.GenerateResource.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\obj\Debug\Arrays1DWinForms.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\bin\Debug\Arrays1DWinForms.exe.config
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\bin\Debug\Arrays1DWinForms.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays1DWinForms\bin\Debug\Arrays1DWinForms.pdb

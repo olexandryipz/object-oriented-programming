@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\357\\Desktop\\OOP-Lab7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22996CDE-5B0E-4B9F-B964-EA312C03713B}|SimpleClassLibraryShape\\SimpleClassLibraryShape.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simpleclasslibraryshape\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22996CDE-5B0E-4B9F-B964-EA312C03713B}|SimpleClassLibraryShape\\SimpleClassLibraryShape.csproj|solutionrelative:simpleclasslibraryshape\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22996CDE-5B0E-4B9F-B964-EA312C03713B}|SimpleClassLibraryShape\\SimpleClassLibraryShape.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simpleclasslibraryshape\\dot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22996CDE-5B0E-4B9F-B964-EA312C03713B}|SimpleClassLibraryShape\\SimpleClassLibraryShape.csproj|solutionrelative:simpleclasslibraryshape\\dot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A1EE65-F8BA-461A-8DA3-4CCBD1D52C87}|SimpleClassLibrary\\SimpleClassLibrary.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simpleclasslibrary\\applicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A1EE65-F8BA-461A-8DA3-4CCBD1D52C87}|SimpleClassLibrary\\SimpleClassLibrary.csproj|solutionrelative:simpleclasslibrary\\applicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900946F6-4A25-45D2-B245-65C4F55BDB9F}|SimpleWindowFormShape\\SimpleWindowFormShape.csproj|c:\\users\\357\\desktop\\oop-lab7\\simplewindowformshape\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900946F6-4A25-45D2-B245-65C4F55BDB9F}|SimpleWindowFormShape\\SimpleWindowFormShape.csproj|solutionrelative:simplewindowformshape\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900946F6-4A25-45D2-B245-65C4F55BDB9F}|SimpleWindowFormShape\\SimpleWindowFormShape.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simplewindowformshape\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900946F6-4A25-45D2-B245-65C4F55BDB9F}|SimpleWindowFormShape\\SimpleWindowFormShape.csproj|solutionrelative:simplewindowformshape\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328BE12-F5AA-410B-B7DB-47CB782355E4}|SimpleClassConsole\\SimpleClassConsole.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simpleclassconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C328BE12-F5AA-410B-B7DB-47CB782355E4}|SimpleClassConsole\\SimpleClassConsole.csproj|solutionrelative:simpleclassconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A1EE65-F8BA-461A-8DA3-4CCBD1D52C87}|SimpleClassLibrary\\SimpleClassLibrary.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simpleclasslibrary\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A1EE65-F8BA-461A-8DA3-4CCBD1D52C87}|SimpleClassLibrary\\SimpleClassLibrary.csproj|solutionrelative:simpleclasslibrary\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900946F6-4A25-45D2-B245-65C4F55BDB9F}|SimpleWindowFormShape\\SimpleWindowFormShape.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simplewindowformshape\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900946F6-4A25-45D2-B245-65C4F55BDB9F}|SimpleWindowFormShape\\SimpleWindowFormShape.csproj|solutionrelative:simplewindowformshape\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A1EE65-F8BA-461A-8DA3-4CCBD1D52C87}|SimpleClassLibrary\\SimpleClassLibrary.csproj|C:\\Users\\357\\Desktop\\OOP-Lab7\\simpleclasslibrary\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A1EE65-F8BA-461A-8DA3-4CCBD1D52C87}|SimpleClassLibrary\\SimpleClassLibrary.csproj|solutionrelative:simpleclasslibrary\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleWindowFormShape\\Form1.cs",
+              "RelativeDocumentMoniker": "SimpleWindowFormShape\\Form1.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleWindowFormShape\\Form1.cs",
+              "RelativeToolTip": "SimpleWindowFormShape\\Form1.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAnwD8AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T09:26:06.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibraryShape\\Shape.cs",
+              "RelativeDocumentMoniker": "SimpleClassLibraryShape\\Shape.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibraryShape\\Shape.cs",
+              "RelativeToolTip": "SimpleClassLibraryShape\\Shape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T15:14:28.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dot.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibraryShape\\Dot.cs",
+              "RelativeDocumentMoniker": "SimpleClassLibraryShape\\Dot.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibraryShape\\Dot.cs",
+              "RelativeToolTip": "SimpleClassLibraryShape\\Dot.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACUAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T15:13:27.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Applicant.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibrary\\Applicant.cs",
+              "RelativeDocumentMoniker": "SimpleClassLibrary\\Applicant.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibrary\\Applicant.cs",
+              "RelativeToolTip": "SimpleClassLibrary\\Applicant.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAiwEAAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T14:52:09.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleWindowFormShape\\Form1.cs",
+              "RelativeDocumentMoniker": "SimpleWindowFormShape\\Form1.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleWindowFormShape\\Form1.cs [Design]",
+              "RelativeToolTip": "SimpleWindowFormShape\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T14:50:35.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleWindowFormShape\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleWindowFormShape\\Program.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleWindowFormShape\\Program.cs",
+              "RelativeToolTip": "SimpleWindowFormShape\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T14:50:33.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibrary\\Student.cs",
+              "RelativeDocumentMoniker": "SimpleClassLibrary\\Student.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibrary\\Student.cs",
+              "RelativeToolTip": "SimpleClassLibrary\\Student.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T14:49:19.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibrary\\Person.cs",
+              "RelativeDocumentMoniker": "SimpleClassLibrary\\Person.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassLibrary\\Person.cs",
+              "RelativeToolTip": "SimpleClassLibrary\\Person.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T14:49:02.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassConsole\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleClassConsole\\Program.cs",
+              "ToolTip": "C:\\Users\\357\\Desktop\\OOP-Lab7\\SimpleClassConsole\\Program.cs",
+              "RelativeToolTip": "SimpleClassConsole\\Program.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAA8wAcAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T14:20:57.701Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

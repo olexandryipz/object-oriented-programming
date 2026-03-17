@@ -1,0 +1,28 @@
+﻿<Window x:Class="lab1oopwpf2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab1oopwpf2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Background="#FF919DB9">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0*"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Label x:Name="label6" Content="Сушко О. Ю. гр. ІПЗ-23-1" Margin="639,394,0,0" RenderTransformOrigin="15.47,12.552" Height="30" VerticalAlignment="Top" HorizontalAlignment="Left" Width="151" Grid.RowSpan="2"/>
+        <TextBox x:Name="textBox1" TextWrapping="Wrap" Margin="66,10,0,0" Grid.RowSpan="2" HorizontalAlignment="Left" Width="60" Height="22" VerticalAlignment="Top" Background="#FFD43A88"/>
+        <TextBox x:Name="textBox2" TextWrapping="Wrap" Margin="66,53,0,0" Grid.RowSpan="2" HorizontalAlignment="Left" Width="60" Height="32" VerticalAlignment="Top" Background="#FFAD889B"/>
+        <TextBox x:Name="textBox3" TextWrapping="Wrap" Margin="66,113,0,0" RenderTransformOrigin="-1.835,2.687" Grid.RowSpan="2" HorizontalAlignment="Left" Width="60" Height="32" VerticalAlignment="Top" Background="#FF9E5A7C"/>
+        <TextBox x:Name="textBox4" TextWrapping="Wrap" Margin="66,217,0,0" Grid.RowSpan="2" HorizontalAlignment="Left" Width="192" Height="32" VerticalAlignment="Top" IsReadOnlyCaretVisible="True" Background="#FFC1C1C1"/>
+        <TextBox x:Name="textBox5" TextWrapping="Wrap" Margin="66,271,0,0" Grid.RowSpan="2" HorizontalAlignment="Left" Width="192" Height="32" VerticalAlignment="Top" RenderTransformOrigin="-1.903,2.364" IsReadOnlyCaretVisible="True" Background="#FF73C57C"/>
+        <Button Content="Обчислити" Margin="66,164,0,0" Click="Button_Click" Grid.RowSpan="2" HorizontalAlignment="Left" Width="83" Height="32" VerticalAlignment="Top" Background="#FFE8A8A8"/>
+        <Label x:Name="label1" Content="a =&#xD;&#xA;" Grid.RowSpan="2" Margin="22,7,0,0" HorizontalAlignment="Left" Width="60" Height="25" VerticalAlignment="Top"/>
+        <Label x:Name="label2" Content="b =" Grid.RowSpan="2" Margin="22,51,0,0" HorizontalAlignment="Left" Width="56" Height="29" VerticalAlignment="Top"/>
+        <Label x:Name="label3" Content="c =&#xD;&#xA;" Grid.RowSpan="2" Margin="22,110,0,0" HorizontalAlignment="Left" Width="30" Height="38" VerticalAlignment="Top"/>
+        <Label x:Name="label4" Content="x1 =&#xD;&#xA;" Grid.RowSpan="2" Margin="22,222,0,0" RenderTransformOrigin="-5.211,4.227" HorizontalAlignment="Left" Width="44" Height="27" VerticalAlignment="Top"/>
+        <Label x:Name="label5" Content="x2 =&#xD;&#xA;" Margin="22,269,0,0" Grid.RowSpan="2" RenderTransformOrigin="-0.33,2.982" HorizontalAlignment="Left" Width="42" Height="34" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>

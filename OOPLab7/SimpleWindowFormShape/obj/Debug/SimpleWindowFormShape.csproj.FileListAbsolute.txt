@@ -1,0 +1,26 @@
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.csproj.AssemblyReference.cache
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.Form1.resources
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.Properties.Resources.resources
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.csproj.GenerateResource.cache
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.csproj.CoreCompileInputs.cache
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleWindowFormShape.exe.config
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleWindowFormShape.exe
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleWindowFormShape.pdb
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleClassLibraryShape.dll
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleClassLibraryShape.pdb
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWi.BD99B7B2.Up2Date
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.exe
+C:\Users\357\Desktop\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleWindowFormShape.exe.config
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleWindowFormShape.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleWindowFormShape.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleClassLibraryShape.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\bin\Debug\SimpleClassLibraryShape.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.csproj.AssemblyReference.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.Form1.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.Properties.Resources.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.csproj.GenerateResource.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.csproj.CopyComplete
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\SimpleWindowFormShape\obj\Debug\SimpleWindowFormShape.pdb

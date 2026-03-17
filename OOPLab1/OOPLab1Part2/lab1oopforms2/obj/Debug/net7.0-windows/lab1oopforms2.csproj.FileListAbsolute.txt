@@ -1,0 +1,17 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\bin\Debug\net7.0-windows\lab1oopforms2.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\bin\Debug\net7.0-windows\lab1oopforms2.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\bin\Debug\net7.0-windows\lab1oopforms2.runtimeconfig.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\bin\Debug\net7.0-windows\lab1oopforms2.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\bin\Debug\net7.0-windows\lab1oopforms2.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.Form1.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.csproj.GenerateResource.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\refint\lab1oopforms2.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.genruntimeconfig.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\ref\lab1oopforms2.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oopforms2\obj\Debug\net7.0-windows\lab1oopforms2.Properties.Resources.resources

@@ -1,0 +1,14 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\bin\Debug\net7.0\StructConlsole.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\bin\Debug\net7.0\StructConlsole.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\bin\Debug\net7.0\StructConlsole.runtimeconfig.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\bin\Debug\net7.0\StructConlsole.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\bin\Debug\net7.0\StructConlsole.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\StructConlsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\StructConlsole.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\StructConlsole.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\StructConlsole.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\StructConlsole.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\refint\StructConlsole.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\StructConlsole.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\StructConlsole.genruntimeconfig.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab4\StructConlsole\obj\Debug\net7.0\ref\StructConlsole.dll

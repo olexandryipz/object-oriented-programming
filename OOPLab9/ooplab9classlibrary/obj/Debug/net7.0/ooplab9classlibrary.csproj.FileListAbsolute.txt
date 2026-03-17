@@ -1,0 +1,11 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\bin\Debug\net7.0\ooplab9classlibrary.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\bin\Debug\net7.0\ooplab9classlibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\bin\Debug\net7.0\ooplab9classlibrary.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\ooplab9classlibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\ooplab9classlibrary.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\ooplab9classlibrary.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\ooplab9classlibrary.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\ooplab9classlibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\refint\ooplab9classlibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\ooplab9classlibrary.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\oop-lab9\ooplab9classlibrary\obj\Debug\net7.0\ref\ooplab9classlibrary.dll

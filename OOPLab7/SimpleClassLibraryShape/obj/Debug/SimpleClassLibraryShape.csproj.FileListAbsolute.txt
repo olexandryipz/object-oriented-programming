@@ -1,0 +1,6 @@
+C:\Users\357\Desktop\OOP-Lab7\SimpleClassLibraryShape\bin\Debug\SimpleClassLibraryShape.dll
+C:\Users\357\Desktop\OOP-Lab7\SimpleClassLibraryShape\bin\Debug\SimpleClassLibraryShape.pdb
+C:\Users\357\Desktop\OOP-Lab7\SimpleClassLibraryShape\obj\Debug\SimpleClassLibraryShape.csproj.AssemblyReference.cache
+C:\Users\357\Desktop\OOP-Lab7\SimpleClassLibraryShape\obj\Debug\SimpleClassLibraryShape.csproj.CoreCompileInputs.cache
+C:\Users\357\Desktop\OOP-Lab7\SimpleClassLibraryShape\obj\Debug\SimpleClassLibraryShape.dll
+C:\Users\357\Desktop\OOP-Lab7\SimpleClassLibraryShape\obj\Debug\SimpleClassLibraryShape.pdb

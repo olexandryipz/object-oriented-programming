@@ -1,0 +1,49 @@
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.exe
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.deps.json
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.runtimeconfig.json
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.dll
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.pdb
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.Form1.resources
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.csproj.GenerateResource.cache
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.AssemblyInfoInputs.cache
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.AssemblyInfo.cs
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.csproj.CoreCompileInputs.cache
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.dll
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\refint\GlazedForm.dll
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.pdb
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.genruntimeconfig.cache
+C:\Users\357\Desktop\OPP-Lab6\GlazedForm\obj\Debug\net7.0-windows\ref\GlazedForm.dll
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.exe
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.deps.json
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.runtimeconfig.json
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.dll
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.pdb
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.Form1.resources
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.csproj.GenerateResource.cache
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.AssemblyInfoInputs.cache
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.AssemblyInfo.cs
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.csproj.CoreCompileInputs.cache
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.sourcelink.json
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.dll
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\refint\GlazedForm.dll
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.pdb
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.genruntimeconfig.cache
+C:\Users\357\Desktop\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\ref\GlazedForm.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.runtimeconfig.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\bin\Debug\net7.0-windows\GlazedForm.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.Form1.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.csproj.GenerateResource.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\refint\GlazedForm.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\GlazedForm.genruntimeconfig.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\GlazedForm\obj\Debug\net7.0-windows\ref\GlazedForm.dll

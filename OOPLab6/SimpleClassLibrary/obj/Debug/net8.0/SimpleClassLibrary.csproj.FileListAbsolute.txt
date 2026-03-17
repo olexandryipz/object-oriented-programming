@@ -1,0 +1,11 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\bin\Debug\net8.0\SimpleClassLibrary.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\bin\Debug\net8.0\SimpleClassLibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\bin\Debug\net8.0\SimpleClassLibrary.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\SimpleClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\SimpleClassLibrary.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\SimpleClassLibrary.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\SimpleClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\SimpleClassLibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\refint\SimpleClassLibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\SimpleClassLibrary.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab6\SimpleClassLibrary\obj\Debug\net8.0\ref\SimpleClassLibrary.dll

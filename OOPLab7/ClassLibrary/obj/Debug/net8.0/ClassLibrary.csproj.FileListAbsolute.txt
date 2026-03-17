@@ -1,0 +1,12 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\bin\Debug\net8.0\ClassLibrary.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\bin\Debug\net8.0\ClassLibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\bin\Debug\net8.0\ClassLibrary.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ClassLibrary.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ClassLibrary.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ClassLibrary.sourcelink.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ClassLibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\refint\ClassLibrary.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ClassLibrary.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\OOP-Lab7\ClassLibrary\obj\Debug\net8.0\ref\ClassLibrary.dll

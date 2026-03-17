@@ -1,0 +1,14 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\bin\Debug\net7.0\lab1oop3.2.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\bin\Debug\net7.0\lab1oop3.2.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\bin\Debug\net7.0\lab1oop3.2.runtimeconfig.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\bin\Debug\net7.0\lab1oop3.2.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\bin\Debug\net7.0\lab1oop3.2.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\lab1oop3.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\lab1oop3.2.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\lab1oop3.2.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\lab1oop3.2.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\lab1oop3.2.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\refint\lab1oop3.2.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\lab1oop3.2.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\lab1oop3.2.genruntimeconfig.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\lab1oop2\lab1oop3.2\obj\Debug\net7.0\ref\lab1oop3.2.dll

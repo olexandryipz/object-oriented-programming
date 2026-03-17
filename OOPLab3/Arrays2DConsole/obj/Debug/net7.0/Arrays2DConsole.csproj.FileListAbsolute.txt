@@ -1,0 +1,14 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\bin\Debug\net7.0\Arrays2DConsole.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\bin\Debug\net7.0\Arrays2DConsole.deps.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\bin\Debug\net7.0\Arrays2DConsole.runtimeconfig.json
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\bin\Debug\net7.0\Arrays2DConsole.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\bin\Debug\net7.0\Arrays2DConsole.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\Arrays2DConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\Arrays2DConsole.AssemblyInfoInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\Arrays2DConsole.AssemblyInfo.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\Arrays2DConsole.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\Arrays2DConsole.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\refint\Arrays2DConsole.dll
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\Arrays2DConsole.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\Arrays2DConsole.genruntimeconfig.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\Arrays1DWinForms\Arrays2DConsole\obj\Debug\net7.0\ref\Arrays2DConsole.dll

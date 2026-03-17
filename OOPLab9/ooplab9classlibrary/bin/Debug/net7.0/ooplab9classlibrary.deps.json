@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "ooplab9classlibrary/1.0.0": {
+        "runtime": {
+          "ooplab9classlibrary.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ooplab9classlibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

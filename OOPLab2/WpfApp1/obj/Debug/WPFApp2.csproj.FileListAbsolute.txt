@@ -1,0 +1,15 @@
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WPFApp2.csproj.AssemblyReference.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\App.g.cs
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WPFApp2.csproj.GenerateResource.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WPFApp2.csproj.CoreCompileInputs.cache
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\Oleksandr\OneDrive\Рабочий стол\WindowsFormsApp2\WpfApp1\obj\Debug\WpfApp1.pdb
